@@ -236,7 +236,7 @@
 
                             <div class="code-section">
                                 <h4>Example Usage</h4>
-<pre><code><span class="keyword">from</span> audio_dsp.synth <span class="keyword">import</span> SubtractiveSynth
+<pre data-audio="synth_subtractive"><code><span class="keyword">from</span> audio_dsp.synth <span class="keyword">import</span> SubtractiveSynth
 <span class="keyword">import</span> soundfile <span class="keyword">as</span> sf
 
 <span class="comment"># Create synth with sawtooth oscillator</span>
@@ -369,7 +369,7 @@ sf.write(<span class="string">"subtractive_synth.wav"</span>, audio, <span class
 
                             <div class="code-section">
                                 <h4>Example Usage</h4>
-<pre><code><span class="keyword">from</span> audio_dsp.synth <span class="keyword">import</span> DX7FMSynth
+<pre data-audio="synth_dx7_fm"><code><span class="keyword">from</span> audio_dsp.synth <span class="keyword">import</span> DX7FMSynth
 <span class="keyword">import</span> soundfile <span class="keyword">as</span> sf
 
 <span class="comment"># Create FM synth</span>
@@ -471,7 +471,7 @@ audio = synth.synthesize(freq=<span class="number">440</span>, duration=<span cl
 
                             <div class="code-section">
                                 <h4>Example Usage</h4>
-<pre><code><span class="keyword">from</span> audio_dsp.synth <span class="keyword">import</span> SuperStackedSynth
+<pre data-audio="synth_superstacked"><code><span class="keyword">from</span> audio_dsp.synth <span class="keyword">import</span> SuperStackedSynth
 
 synth = SuperStackedSynth()
 
@@ -720,7 +720,7 @@ synth.synthesize(
 
                             <div class="code-section">
                                 <h4>Example Usage</h4>
-<pre><code><span class="keyword">from</span> audio_dsp.synth <span class="keyword">import</span> DrumSynth
+<pre data-audio="synth_drums"><code><span class="keyword">from</span> audio_dsp.synth <span class="keyword">import</span> DrumSynth
 <span class="keyword">import</span> soundfile <span class="keyword">as</span> sf
 <span class="keyword">import</span> numpy <span class="keyword">as</span> np
 
@@ -844,7 +844,7 @@ sf.write(<span class="string">"drum_pattern.wav"</span>, pattern, <span class="n
 
                             <div class="code-section">
                                 <h4>Example Usage</h4>
-<pre><code><span class="keyword">from</span> audio_dsp.synth.pluck <span class="keyword">import</span> generate_string_pluck
+<pre data-audio="synth_pluck"><code><span class="keyword">from</span> audio_dsp.synth.pluck <span class="keyword">import</span> generate_string_pluck
 
 <span class="comment"># Bright acoustic guitar pluck</span>
 generate_string_pluck(
@@ -983,7 +983,7 @@ generate_string_pluck(
 
                             <div class="code-section">
                                 <h4>Example Usage</h4>
-<pre><code><span class="keyword">from</span> audio_dsp.synth.dialup_synth <span class="keyword">import</span> generate_56k_dialup
+<pre data-audio="synth_dialup"><code><span class="keyword">from</span> audio_dsp.synth.dialup_synth <span class="keyword">import</span> generate_56k_dialup
 
 <span class="comment"># Generate nostalgic dialup sounds</span>
 generate_56k_dialup(
@@ -1057,7 +1057,7 @@ generate_56k_dialup(
 
                             <div class="code-section">
                                 <h4>Example Usage</h4>
-<pre><code><span class="keyword">from</span> audio_dsp.synth.chip_tone <span class="keyword">import</span> (
+<pre data-audio="synth_chiptone"><code><span class="keyword">from</span> audio_dsp.synth.chip_tone <span class="keyword">import</span> (
     generate_kick,
     generate_snare,
     generate_cymbal,

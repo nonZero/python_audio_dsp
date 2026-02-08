@@ -41,3 +41,6 @@ build/
 *.egg-info/
 __pycache__/
 *.pyc
+
+# Docs build output
+docs/_site/

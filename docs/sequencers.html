@@ -92,7 +92,7 @@
 
                             <div class="code-section">
                                 <h4>PatternSequencer Example</h4>
-<pre><code><span class="keyword">from</span> audio_dsp.sequencer <span class="keyword">import</span> PatternSequencer, SampleManager
+<pre data-audio="seq_pattern"><code><span class="keyword">from</span> audio_dsp.sequencer <span class="keyword">import</span> PatternSequencer, SampleManager
 <span class="keyword">from</span> audio_dsp.synth <span class="keyword">import</span> SubtractiveSynth
 <span class="keyword">import</span> numpy <span class="keyword">as</span> np
 
@@ -348,7 +348,7 @@ rhythm = seq.generate_fractal_rhythm(depth=<span class="number">4</span>, random
 
                             <div class="code-section">
                                 <h4>Legacy API</h4>
-<pre><code><span class="keyword">from</span> audio_dsp.sequencer.raga_generator <span class="keyword">import</span> (
+<pre data-audio="seq_raga"><code><span class="keyword">from</span> audio_dsp.sequencer.raga_generator <span class="keyword">import</span> (
     choose_raga,
     generate_fractal_rhythm,
     generate_random_core_pattern,
@@ -466,7 +466,7 @@ sf.write(<span class="string">"raga_melody.wav"</span>, np.concatenate(melody_au
 
                             <div class="code-section">
                                 <h4>TreeSequencer (Unified API)</h4>
-<pre><code><span class="keyword">from</span> audio_dsp.sequencer.tree_composer <span class="keyword">import</span> TreeSequencer
+<pre data-audio="seq_tree"><code><span class="keyword">from</span> audio_dsp.sequencer.tree_composer <span class="keyword">import</span> TreeSequencer
 
 <span class="comment"># Create tree sequencer</span>
 seq = TreeSequencer(bpm=<span class="number">120</span>, root_freq=<span class="number">261.63</span>)  <span class="comment"># C4</span>
@@ -553,7 +553,7 @@ audio, sr = generate_audio_from_tree(path)</code></pre>
 
                             <div class="code-section">
                                 <h4>ChordProgressionSequencer (Unified API)</h4>
-<pre><code><span class="keyword">from</span> audio_dsp.sequencer.stepping_chord_progressions <span class="keyword">import</span> ChordProgressionSequencer
+<pre data-audio="seq_chords"><code><span class="keyword">from</span> audio_dsp.sequencer.stepping_chord_progressions <span class="keyword">import</span> ChordProgressionSequencer
 
 <span class="comment"># Create sequencer with 24-TET (quarter tones)</span>
 seq = ChordProgressionSequencer(
@@ -843,7 +843,7 @@ output = generate_pattern(
 
                             <div class="code-section">
                                 <h4>MelodySequencer (Unified API)</h4>
-<pre><code><span class="keyword">from</span> audio_dsp.sequencer.melody_choice <span class="keyword">import</span> MelodySequencer
+<pre data-audio="seq_melody"><code><span class="keyword">from</span> audio_dsp.sequencer.melody_choice <span class="keyword">import</span> MelodySequencer
 <span class="keyword">import</span> soundfile <span class="keyword">as</span> sf
 
 <span class="comment"># Create melody sequencer</span>
